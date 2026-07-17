@@ -1,0 +1,13 @@
+# Environment
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Backups
+server_backups/
+
+# OS
+Thumbs.db
+.DS_Store

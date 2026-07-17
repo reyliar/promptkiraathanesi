@@ -1,0 +1,16 @@
+{
+    "badwords": [],
+    "bypass_roles": [],
+    "bypass_channels": [],
+    "warnings": {},
+    "cases": [],
+    "automod": {
+        "enabled": true,
+        "anti_spam": true,
+        "anti_raid": true,
+        "delete_links": true
+    },
+    "raid_cache": {},
+    "spam_cache": {},
+    "log_channel": null
+}

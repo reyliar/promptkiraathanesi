@@ -1,0 +1,6 @@
+py-cord
+aiohttp
+python-dotenv
+pynacl
+psutil
+pyhandbrake
